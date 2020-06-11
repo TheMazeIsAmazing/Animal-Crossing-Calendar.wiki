@@ -10,4 +10,4 @@ Reference: [1]    [2]     [3]     [4]
 3. This is the number that will change if there is made a 'major' change such as adding newly announced events or many 'under the hood' changes.
 4. This number will change if there are small changes in the calendar such as a spelling mistake or something similar.
 
-Sometimes you'll see versions like v0.2 instead of v0.2.0.0, this is done because of it being a new/'raw' version. If there happens to be a small patch the version will go v0.2 -> v0.2.0.1.
+Sometimes you'll see versions like v0.2 instead of v0.2.0.0, this is done because of it being a new/'raw' version. If there happens to be a small patch needed in that sub-version, the version number will go e.g. from v0.2 -> v0.2.0.1.
