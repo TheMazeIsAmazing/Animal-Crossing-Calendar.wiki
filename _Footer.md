@@ -1,0 +1,1 @@
+Animal Crossing Is a trademark from Nintendo Co. Ltd. This product is not associated with Nintendo in any way.
